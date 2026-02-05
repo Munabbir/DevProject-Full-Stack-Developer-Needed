@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DevProject – Full‑Stack Developer Needed</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            bg: '#070b14',
+            panel: '#0c1220',
+            accent: '#22d3ee',
+            accent2: '#38bdf8'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-bg text-slate-200 font-sans overflow-x-hidden">
+
+<!-- NAV -->
+<header class="sticky top-0 z-50 backdrop-blur-lg bg-bg/80 border-b border-slate-800">
+  <div class="navbar bg-bg/80 shadow-sm">
+  <div class="navbar-start">
+    <div class="dropdown">
+      <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>
+      </div>
+      <ul
+        tabindex="-1"
+        class="menu menu-sm dropdown-content bg-bg/80 rounded-box z-1 mt-3 w-52 p-2 shadow">
+        <li  class="hover:border-accent hover:text-accent"><a href="#">Requirements</a></li>
+        <li  class="hover:border-accent hover:text-accent"><a>Expertise</a></li>
+        <li><a href="#" class="hover:border-accent hover:text-accent">Features</a></li>
+      </ul>
+    </div>
+    <a class="text-xl font-bold text-accent">DevProject</a>
+  </div>
+  <div class="navbar-center hidden lg:flex">
+    <ul class="menu menu-horizontal px-1">
+      <li  class="hover:border-accent hover:text-accent text-lg"><a href="#">Requirements</a></li>
+        <li  class="hover:border-accent hover:text-accent text-lg"><a>Expertise</a></li>
+        <li><a href="#" class="hover:border-accent hover:text-accent text-lg">Features</a></li>
+    </ul>
+  </div>
+  <div class="navbar-end">
+    <a class="hidden md:block bg-accent text-black px-4 py-2 rounded-lg font-semibold transition-all duration-300 hover:bg-cyan-300 hover:shadow-lg hover:shadow-cyan-500/30 hover:-translate-y-0.5">Get Started</a>
+  </div>
+</div>
+</header>
+
+<!-- HERO -->
+<section class="max-w-7xl mx-auto px-6 py-16 md:py-24 grid md:grid-cols-2 gap-12 md:gap-16 items-center">
+  <div>
+    <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold leading-tight">
+      Full‑Stack Developer Needed for <span class="text-accent2">Unfinished Web Project</span>
+    </h1>
+    <p class="mt-6 text-slate-400 max-w-xl">
+      An existing project awaits completion. The previous developer couldn’t finish — now we need an expert to step in, review the codebase, and deliver a production‑ready solution.
+    </p>
+    <div class="mt-8 flex flex-col sm:flex-row gap-4">
+      <button class="bg-accent2 text-black px-6 py-3 rounded-lg font-semibold transition-all duration-300 hover:bg-sky-300 hover:shadow-xl hover:shadow-sky-500/30 hover:-translate-y-0.5">Review Project & Get Started</button>
+      <button class="border border-slate-600 px-6 py-3 rounded-lg transition-all duration-300 hover:border-accent hover:text-accent hover:bg-panel hover:-translate-y-0.5">View Technical Requirements</button>
+    </div>
+    <div class="mt-8 flex gap-6 text-sm text-slate-400">
+      <span>NDA Protected</span>
+      <span>Flexible Timeline</span>
+      <span>Fair Compensation</span>
+    </div>
+  </div>
+  <div class="rounded-2xl h-80 w-96 flex items-center justify-center">
+    <img class="rounded-xl" src="./img/img-1.png" alt="">
+  </div>
+</section>
+
+<!-- REQUIREMENTS -->
+<section class="max-w-7xl mx-auto px-6 py-20">
+  <p class="text-center text-xs tracking-widest text-accent uppercase">Technical Requirements</p>
+  <h2 class="mt-3 text-2xl sm:text-3xl md:text-4xl font-extrabold text-center">What the Project <span class="text-accent">Needs</span></h2>
+  <p class="text-center text-slate-400 mt-4 max-w-2xl mx-auto">The project requires expertise across multiple technical domains. Here's what needs to be implemented or completed.</p>
+
+  <div class="mt-14 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+    <!-- Card 1 -->
+    <div class="group bg-panel/80 backdrop-blur rounded-2xl p-6 border border-slate-800 transition-all duration-300 hover:border-accent hover:shadow-xl hover:shadow-cyan-500/20">
+      <div class="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center mb-4">
+        <i class="fa-solid fa-user-shield text-accent text-xl"></i>
+      </div>
+      <h3 class="font-semibold text-lg">Secure User Authentication</h3>
+      <p class="mt-2 text-sm text-slate-400">Login, registration, password resets, and role-based access control with industry‑standard security.</p>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="group bg-panel/80 backdrop-blur rounded-2xl p-6 border border-slate-800 transition-all duration-300 hover:border-accent hover:shadow-xl hover:shadow-cyan-500/20">
+      <div class="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center mb-4">
+        <i class="fa-solid fa-database text-accent text-xl"></i>
+      </div>
+      <h3 class="font-semibold text-lg">Database Architecture</h3>
+      <p class="mt-2 text-sm text-slate-400">Scalable schema design, optimized queries, and secure data storage with proper indexing.</p>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="group bg-panel/80 backdrop-blur rounded-2xl p-6 border border-slate-800 transition-all duration-300 hover:border-accent hover:shadow-xl hover:shadow-cyan-500/20">
+      <div class="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center mb-4">
+        <i class="fa-solid fa-globe text-accent text-xl"></i>
+      </div>
+      <h3 class="font-semibold text-lg">API Connectivity</h3>
+      <p class="mt-2 text-sm text-slate-400">Third‑party integrations, RESTful API design, and extensible service architecture.</p>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="group bg-panel/80 backdrop-blur rounded-2xl p-6 border border-slate-800 transition-all duration-300 hover:border-accent hover:shadow-xl hover:shadow-cyan-500/20">
+      <div class="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center mb-4">
+        <i class="fa-solid fa-lock text-accent text-xl"></i>
+      </div>
+      <h3 class="font-semibold text-lg">Security Implementation</h3>
+      <p class="mt-2 text-sm text-slate-400">Data encryption, input validation, CSRF protection, and secure session management.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="max-w-7xl mx-auto px-6 py-20">
+  <p class="text-center text-xs tracking-widest text-accent uppercase">Required Expertise</p>
+  <h2 class="mt-3 text-2xl sm:text-3xl md:text-4xl font-extrabold text-center">Skills We’re <span class="text-accent">Looking For</span></h2>
+  <p class="text-center text-slate-400 mt-4 max-w-2xl mx-auto">We need a developer with a strong foundation across these core competencies.</p>
+
+  <div class="mt-14 grid sm:grid-cols-2 lg:grid-cols-2 gap-6">
+    <!-- Card 1 -->
+    <div class="group bg-panel/80 backdrop-blur rounded-2xl p-6 border border-slate-800 transition-all duration-300 hover:border-accent hover:shadow-xl hover:shadow-cyan-500/20">
+      <div class="flex items-start gap-4">
+        <div class="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center">
+          <i class="fa-solid fa-server text-accent"></i>
+        </div>
+        <div>
+          <h3 class="font-semibold">Backend Development</h3>
+          <p class="mt-1 text-sm text-slate-400">Node.js, Python, or similar server-side technologies with proven scalability experience.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="group bg-panel/80 backdrop-blur rounded-2xl p-6 border border-slate-800 transition-all duration-300 hover:border-accent hover:shadow-xl hover:shadow-cyan-500/20">
+      <div class="flex items-start gap-4">
+        <div class="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center">
+          <i class="fa-solid fa-database text-accent"></i>
+        </div>
+        <div>
+          <h3 class="font-semibold">Database Management</h3>
+          <p class="mt-1 text-sm text-slate-400">SQL/NoSQL database design, migrations, query optimization, and data integrity.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="group bg-panel/80 backdrop-blur rounded-2xl p-6 border border-slate-800 transition-all duration-300 hover:border-accent hover:shadow-xl hover:shadow-cyan-500/20">
+      <div class="flex items-start gap-4">
+        <div class="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center">
+          <i class="fa-solid fa-code text-accent"></i>
+        </div>
+        <div>
+          <h3 class="font-semibold">RESTful API Design</h3>
+          <p class="mt-1 text-sm text-slate-400">Clean API architecture, proper HTTP methods, authentication, and documentation.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="group bg-panel/80 backdrop-blur rounded-2xl p-6 border border-slate-800 transition-all duration-300 hover:border-accent hover:shadow-xl hover:shadow-cyan-500/20">
+      <div class="flex items-start gap-4">
+        <div class="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center">
+          <i class="fa-solid fa-shield-halved text-accent"></i>
+        </div>
+        <div>
+          <h3 class="font-semibold">Security Best Practices</h3>
+          <p class="mt-1 text-sm text-slate-400">OWASP guidelines, encryption, secure authentication, and vulnerability assessment.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Center Card -->
+  <div class="mt-6 max-w-xl mx-auto">
+    <div class="group bg-panel/80 backdrop-blur rounded-2xl p-6 border border-slate-800 transition-all duration-300 hover:border-accent hover:shadow-xl hover:shadow-cyan-500/20">
+      <div class="flex items-start gap-4">
+        <div class="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center">
+          <i class="fa-solid fa-screwdriver-wrench text-accent"></i>
+        </div>
+        <div>
+          <h3 class="font-semibold">Codebase Review & Refactoring</h3>
+          <p class="mt-1 text-sm text-slate-400">Ability to understand existing code, identify issues, and implement clean solutions.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="max-w-7xl mx-auto px-6 py-16 md:py-20">
+  <h2 class="text-2xl sm:text-3xl font-bold text-center">Core Functionality <span class="text-accent">Breakdown</span></h2>
+
+  <div class="mt-16 grid md:grid-cols-2 gap-12 items-center">
+    <div>
+      <h3 class="text-xl font-semibold mb-4">User Authentication</h3>
+      <ul class="space-y-2 text-slate-400 list-disc list-inside">
+        <p> <i class="fa-regular fa-circle-check text-accent"></i> Encrypted passwords</p>
+        <p> <i class="fa-regular fa-circle-check text-accent"></i> JWT / token‑based sessions</p>
+        <p> <i class="fa-regular fa-circle-check text-accent"></i> OAuth integration</p>
+        <p> <i class="fa-regular fa-circle-check text-accent"></i> RBAC permissions</p>
+      </ul>
+    </div>
+    <div class=" rounded-xl h-64 w-96">
+      <img class="rounded-xl" src="./img/img-2.webp" alt="">
+    </div>
+  </div>
+
+  <div class="mt-24 grid md:grid-cols-2 gap-12 items-center">
+    <div class=" rounded-xl h-64 w-96">
+      <img class="rounded-xl" src="./img/img-3.webp" alt="">
+    </div>
+    <div>
+      <h3 class="text-xl font-semibold mb-4">Database Integration</h3>
+      <ul class="space-y-2 text-slate-400 list-disc list-inside">
+         <p> <i class="fa-regular fa-circle-check text-accent"></i> Optimized queries</p>
+        <p> <i class="fa-regular fa-circle-check text-accent"></i> Indexing strategies</p>
+        <p> <i class="fa-regular fa-circle-check text-accent"></i> OAuth integration</p>
+        <p> <i class="fa-regular fa-circle-check text-accent"></i> Validation & sanitation</p>
+        <p> <i class="fa-regular fa-circle-check text-accent"></i> Future‑ready migrations</p>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- SUCCESS -->
+<section class="max-w-7xl mx-auto px-6 py-16 md:py-20">
+  <div class="bg-panel rounded-2xl p-12 text-center">
+    <h2 class="text-3xl font-bold">Built for Long‑Term Success</h2>
+    <p class="mt-4 text-slate-400">Clean, maintainable, scalable, and production‑ready code.</p>
+    <div class="mt-10 grid sm:grid-cols-2 md:grid-cols-3 gap-6">
+      <div class="flex flex-col items-center gap-2">
+        <i class="fa-solid fa-circle-check text-accent text-2xl"></i>
+        <span>Production-Ready</span>
+      </div>
+      <div class="flex flex-col items-center gap-2">
+        <i class="fa-solid fa-chart-line text-accent text-2xl"></i>
+        <span>Scalable Infrastructure</span>
+      </div>
+      <div class="flex flex-col items-center gap-2">
+        <i class="fa-solid fa-building-shield text-accent text-2xl"></i>
+        <span>Enterprise-Grade Security</span>
+      </div>
+    </div>
+      <div>Scalable Infrastructure</div>
+      <div>Enterprise‑Grade Security</div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="max-w-7xl mx-auto px-6 py-24 text-center">
+  <h2 class="text-4xl font-bold">Ready to <span class="text-accent">Get Started?</span></h2>
+  <p class="mt-4 text-slate-400">Let’s discuss requirements and timeline. All conversations are NDA‑protected.</p>
+  <div class="mt-8 flex flex-col sm:flex-row justify-center gap-4">
+    <button class="bg-accent2 text-black px-8 py-3 rounded-lg font-semibold transition-all duration-300 hover:bg-sky-300 hover:shadow-xl hover:shadow-sky-500/40 hover:-translate-y-0.5">Start the Project</button>
+    <button class="border border-slate-600 px-8 py-3 rounded-lg transition-all duration-300 hover:border-accent hover:text-accent hover:bg-panel hover:-translate-y-0.5">Discuss Requirements</button>
+  </div>
+</section>
+
+<footer class="footer sm:footer-horizontal bg-panel text-neutral-content p-10 flex flex-col sm:flex-row items-center justify-around">
+  <nav>
+    <h6 class="footer-title">Services</h6>
+    <a class="link link-hover">Branding</a>
+    <a class="link link-hover">Design</a>
+    <a class="link link-hover">Marketing</a>
+    <a class="link link-hover">Advertisement</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title">Company</h6>
+    <a class="link link-hover">About us</a>
+    <a class="link link-hover">Contact</a>
+    <a class="link link-hover">Jobs</a>
+    <a class="link link-hover">Press kit</a>
+  </nav>
+  <nav>
+    <h6 class="footer-title">Legal</h6>
+    <a class="link link-hover">Terms of use</a>
+    <a class="link link-hover">Privacy policy</a>
+    <a class="link link-hover">Cookie policy</a>
+  </nav>
+</footer>
+
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    if(menuBtn){
+      menuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+    }
+  </script>
+</body>
+</html>
